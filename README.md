@@ -88,5 +88,5 @@ temp file deletion/
 ### Option 1: For Developers (Running from Source)
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/temp-file-cleaner.git](https://github.com/YOUR_USERNAME/temp-file-cleaner.git)
+   git clone https://github.com/tanujmahajanoo7/win-temp-cleaner)
    cd temp-file-cleaner"# win-temp-cleaner" 
